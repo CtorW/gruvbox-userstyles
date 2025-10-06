@@ -1,0 +1,125 @@
+/* ==UserStyle==
+@name           gruvbox Google-Gemini
+@namespace      github.com/CtorW/
+@version        1.0.0
+@license        CC-BY-NC-ND-4.0
+@description    gruvbox Google-Gemini by CtorW
+@author         CtorW
+==/UserStyle== */
+
+@-moz-document domain("gemini.google.com") {
+div[id^="mat-menu-panel"]  {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+div[id^="mat-menu-panel"]  > div > div > div.upgrade-container.helium-upsell-container.ng-star-inserted > div.upgrade-button-container > button {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+#app-root > main > div > bard-mode-switcher > div > button {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+#app-root > main > side-navigation-v2 > bard-sidenav-container > bard-sidenav {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+#app-root > main > div > button {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+#app-root > main > side-navigation-v2 > bard-sidenav-container > bard-sidenav > side-navigation-content > div > div > mat-action-list.mat-mdc-action-list.mat-mdc-list-base.mdc-list.top-action-list.ng-star-inserted > side-nav-action-button > button.mdc-icon-button.mat-mdc-icon-button.mat-mdc-button-base.mat-mdc-tooltip-trigger.temp-chat-button.ng-tns-c549185275-9.mat-unthemed.ng-star-inserted {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+div[id^="conversations-list"] > div > div.mat-mdc-tooltip-trigger.conversation.ng-tns-c559597156-12.ng-trigger.ng-trigger-conversationListRevealAnimation.selected {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+[id^="user-query-content"] > span {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+[id^="message-content-id-r_"] {
+  padding: 1rem;
+  margin-bottom: 10px;
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+bard-avatar {
+    padding: 5px;
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+#app-root > main > top-bar-actions > div > div > upsell-button > button {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+div[id^="cdk-overlay-"].cdk-overlay-pane:nth-child(-n + 999) > mat-card {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+#app-root > main > side-navigation-v2 > bard-sidenav-container > bard-sidenav-content > div.content-wrapper > div > div.content-container > chat-window > div > input-container > div > input-area-v2 > div > div > div.trailing-actions-wrapper.ng-tns-c4168786212-7 > div > div.mat-mdc-tooltip-trigger.send-button-container.ng-tns-c4168786212-7.inner.ng-star-inserted.visible > button {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+#app-root > main > side-navigation-v2 > bard-sidenav-container > bard-sidenav-content > div.content-wrapper > div > div.content-container > chat-window > div > input-container > div > input-area-v2 > div > div {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+div [id^="mat-mdc-dialog-"] > div > div {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+
+div [id^="mat-mdc-dialog-"] > div > div > message-dialog > mat-dialog-actions > button {
+background: #FAEFC3;
+border-radius: 10px;
+border: 3px solid #948472;
+box-shadow: 0 6px 0 0 #2A2A2A;
+}
+}
